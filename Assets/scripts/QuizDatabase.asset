@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 778d3cfae1bce57418f68a87d44fe569, type: 3}
+  m_Name: QuizDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::RetroQuizGame.QuizDatabase
+  questions:
+  - question: WHAT PLANET IS KNOWN AS THE RED PLANET?
+    choices:
+    - VENUS
+    - MARS
+    - JUPITER
+    - SATURN
+    correctIndex: 1
+  - question: HOW MANY LEGS DOES A SPIDER HAVE?
+    choices:
+    - 6
+    - 8
+    - 10
+    - 4
+    correctIndex: 1
+  - question: WHAT IS THE LARGEST OCEAN ON EARTH?
+    choices:
+    - ATLANTIC
+    - INDIAN
+    - ARCTIC
+    - PACIFIC
+    correctIndex: 3
+  - question: WHO PAINTED THE MONA LISA?
+    choices:
+    - VAN GOGH
+    - PICASSO
+    - DA VINCI
+    - MONET
+    correctIndex: 2
+  - question: WHAT IS THE CHEMICAL SYMBOL FOR GOLD?
+    choices:
+    - AG
+    - AU
+    - GD
+    - GO
+    correctIndex: 1
+  - question: HOW MANY CONTINENTS ARE THERE?
+    choices:
+    - 5
+    - 6
+    - 7
+    - 8
+    correctIndex: 2
+  - question: WHAT IS THE FASTEST LAND ANIMAL?
+    choices:
+    - LION
+    - CHEETAH
+    - HORSE
+    - LEOPARD
+    correctIndex: 1
+  - question: WHICH COUNTRY IS HOME TO THE KANGAROO?
+    choices:
+    - BRAZIL
+    - INDIA
+    - AUSTRALIA
+    - EGYPT
+    correctIndex: 2
+  - question: WHAT GAS DO PLANTS ABSORB FROM THE AIR?
+    choices:
+    - OXYGEN
+    - NITROGEN
+    - CARBON DIOXIDE
+    - HYDROGEN
+    correctIndex: 2
+  - question: HOW MANY PLAYERS ARE ON A SOCCER TEAM ON THE FIELD?
+    choices:
+    - 9
+    - 10
+    - 11
+    - 12
+    correctIndex: 2
+  - question: WHAT IS THE SMALLEST PRIME NUMBER?
+    choices:
+    - 0
+    - 1
+    - 2
+    - 3
+    correctIndex: 2
+  - question: WHICH PLANET HAS THE MOST MOONS IN OUR SOLAR SYSTEM?
+    choices:
+    - EARTH
+    - MARS
+    - SATURN
+    - NEPTUNE
+    correctIndex: 2
